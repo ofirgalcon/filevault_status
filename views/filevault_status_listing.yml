@@ -1,4 +1,4 @@
-i18n_title: filevault_status.filevault_info
+i18n_title: filevault_status.filevault_report
 js_link: module/filevault_status/js/filevault_status
 not_null_column: filevault_status.filevault_status
 table:

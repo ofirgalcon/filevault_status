@@ -1,6 +1,6 @@
 <div id="filevault-status-tab"></div>
 
-<h2><span data-i18n="filevault_status.filevault_info"></span></h2>
+<h2 data-i18n="filevault_status.filevault_info"></h2>
 
 <div class="row">
     <div class="col-md-12">
