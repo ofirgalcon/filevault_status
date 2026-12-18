@@ -240,19 +240,7 @@ $queryobj = new Filevault_status_model();
             return;
         }
         
-        // Whitelist allowed columns
-        $allowed_columns = [
-            'filevault_status', 'auth_restart_support', 'has_institutional_recovery_key', 
-            'has_personal_recovery_key', 'conversion_state', 'bootstraptoken_supported', 
-            'bootstraptoken_escrowed'
-        ];
-        
-        if (!in_array($column, $allowed_columns)) {
-            jsonView(['error' => "Column '$column' not allowed"]);
-            return;
-        }
-        
-        $queryobj = new Filevault_status_model();
+$queryobj = new Filevault_status_model();
         
         // Special handling for filevault_status column
         if ($column === 'filevault_status') {
